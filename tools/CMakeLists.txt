@@ -14,7 +14,7 @@ target_link_libraries(rime_api_console ${rime_console_deps})
 set(rime_console_src "rime_console.cc")
 add_executable(rime_console ${rime_console_src})
 target_compile_definitions(rime_console PRIVATE RIME_IMPORTS)
-target_link_libraries(rime_console ${rime_console_deps})
+target_link_libraries(rime_console stdc++fs boost_regex ${rime_console_deps})
 
 set(rime_deployer_src "rime_deployer.cc")
 add_executable(rime_deployer ${rime_deployer_src})

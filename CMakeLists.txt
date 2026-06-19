@@ -7,6 +7,7 @@ set(CMAKE_CXX_STANDARD 17)
 
 set(rime_version 1.17.0)
 set(rime_soversion 1)
+link_libraries(stdc++fs boost_regex)
 
 add_definitions(-DRIME_VERSION="${rime_version}")
 
